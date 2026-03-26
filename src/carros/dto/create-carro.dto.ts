@@ -39,4 +39,8 @@ export class CreateCarroDto {
 
 	@IsString()
 	descripcion!: string;
+
+	@IsInt()
+	@Min(1)
+	price!: number;
 }

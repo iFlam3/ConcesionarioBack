@@ -46,4 +46,7 @@ export class Carro {
 
 	@Column({ name: 'descripcion', type: 'text' })
 	descripcion!: string;
+
+	@Column({ name: 'price', type: 'int' })
+	price!: number;
 }

@@ -1,7 +1,7 @@
 import { Controller, Get, Post, Body, Patch, Param, Delete } from '@nestjs/common';
 import { CarrosService } from './carros.service';
-import type { CreateCarroDto } from './dto/create-carro.dto';
-import type { UpdateCarroDto } from './dto/update-carro.dto';
+import { CreateCarroDto } from './dto/create-carro.dto';
+import { UpdateCarroDto } from './dto/update-carro.dto';
 
 @Controller('carros')
 export class CarrosController {
